@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>oumra Prestige</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+
+    <div class="container-fluid Nave_color bg-white nave_photo sticky-top">
+
+        <nav class="container navbar navbar-expand-lg">
+
+            <div class="d-flex gap-2 justify-content-start align-items-center text-white" style="width: 32%;">
+                <article class="Logo d-flex justify-content-center bg-warning align-items-center"><h5 class="m-0">OP</h5></article>
+                <p class="navbar-brand m-0 mb-0 blanche_nave">Oumra Prestige</p>
+            </div>
+            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+              aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+        
+            <div class="collapse navbar-collapse" id="navbarText">
+            
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-2">
+                <li class="nav-item"><a class="nav-link active hover_orange blanche_nave" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link active hover_orange blanche_nave" href="Apropos.html">À propos</a></li>
+                <li class="nav-item"><a class="nav-link active hover_orange blanche_nave" href="Reservation.html">Réservation</a></li>
+                <li class="nav-item"><a class="nav-link active hover_orange Page_actuel" href="Contact.html">Contact</a></li>
+              </ul>
+          
+              <div class="d-flex gap-3 align-items-center">
+                <a class="btn btn-secondary rounded-pill text-white" href="Connexion.html">Connexion</a>
+                <a class="btn btn-warning rounded-pill text-white" href="Inscrire.html">S'inscrire</a>
+              </div>
+          
+            </div>
+
+        </nav>
+
+    </div>
+
+    <main>
+      <section class="container-fluid bg-warning p-5">
+        <div class="container p-5 text-center text-white">
+          <h1>Contactez-nous</h1>
+          <p>Nous sommes là pour répondre à toutes vos questions</p>
+        </div>
+      </section>
+
+      <section class="container  mt-5 p-3">
+
+        <div class="row g-3">
+
+          <div class="col-12 col-md-6 col-lg-6">
+              <form class="p-4 form" action="get">
+                <legend class="mb-3">Envoyez-nous un message</legend>
+                <div class="mb-3">
+                  <label for="Nom" class="form-label">Nom complet * :</label>
+                  <input type="text" class="form-control" id="Nom" placeholder="Prénom et nom">
+                </div>
+              
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email* :</label>
+                  <input type="email" class="form-control" id="email" placeholder="votre.email@exemple.ne">
+                </div>
+              
+                <div class="mb-3">
+                  <label for="Téléphone" class="form-label">Téléphone :</label>
+                  <input type="tel" class="form-control" id="Téléphone">
+                </div>
+              
+                <div class="mb-3" style="line-height: 35px;">
+                  <label for="">Sujet*</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected>Open this select menu</option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+              
+                <div class="mb-3">
+                  <label for="exampleFormControlTextarea1" class="form-label">Message *</label>
+                  <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Décrivez votre demande en détail..." rows="3"></textarea>
+                   <p class="m-0 text-secondary">Minimum 20 caractères</p>
+                </div>
+              
+                <div class="col-12">
+                  <button class="btn btn-warning w-100 text-white" type="submit"><i class="bi bi-envelope"></i> Envoyer le message</button>
+                </div>
+              
+              </form>
+            </div>  
+
+            <div class="col-12 col-md-6 col-lg-6">
+              <div class="d-flex flex-column gap-4">
+               <div class="form p-4">
+
+                <h4 class="mb-4">Nos coordonnées</h4>
+                <div class="d-flex gap-2">
+                  <article class="Cercle bg-warning d-flex justify-content-center align-items-center text-white fs-5"><i class="bi bi-telephone"></i></article>
+                  <article>
+                    <h6>Téléphone</h6>
+                    <p class="m-0">+227 12 34 56 78</p>
+                    <p>Lun-Ven : 9h-18h | Sam : 10h-16h</p>
+                  </article>
+                </div>
+
+                <div class="d-flex gap-2">
+                  <article class="Cercle bg-success d-flex justify-content-center align-items-center text-white fs-5"><i class="bi bi-envelope-at"></i></article>
+                  <article>
+                    <h6>Email</h6>
+                    <p class="m-0">contact@oumraprestige.ne</p>
+                    <p>Réponse sous 24h</p>
+                  </article>
+                </div>
+
+                <div class="d-flex gap-2">
+                  <article class="Cercle bg-primary d-flex justify-content-center align-items-center text-white fs-5"><i class="bi bi-geo-alt"></i></article>
+                  <article>
+                    <h6>Adress</h6>
+                    <p class="m-0">Avenue de Labou Sanni</p>
+                    <p>Niamey, Niger</p>
+                  </article>
+                </div>
+
+                <div class="d-flex gap-2">
+                  <article class="Cercle bg-danger d-flex justify-content-center align-items-center text-white fs-5"><i class="bi bi-exclamation-triangle"></i></article>
+                  <article>
+                    <h6>Urgence 24/7</h6>
+                    <p class="m-0">+227 12 34 56 78</p>
+                    <p>Pour les pèlerins en voyage</p>
+                  </article>
+                </div>
+
+               </div>
+
+               <div class="form p-4">
+                <h3 class="mb-3">Questions fréquentes</h3>
+                <article>
+                  <h6 class="m-0">Quel est le délai de réponse ?</h6>
+                  <p class="text-secondary">Nous répondons généralement sous 24h ouvrées.</p>
+                </article>
+
+                <article>
+                  <h6 class="m-0">Puis-je appeler directement?</h6>
+                  <p class="text-secondary">Oui, notre équipe est disponible du lundi au samedi.</p>
+                </article>
+
+                <article>
+                  <h6 class="m-0">Visites sur rendez-vous ?</h6>
+                  <p class="text-secondary">Oui, contactez-nous vour orendre rendez-vous.</p>
+                </article>
+
+               </div>
+              </div>
+            </div> 
+          
+         </div> 
+      </section>
+
+
+      <section class="container-fluid bg-secondary-subtle p-3">
+        <div class="container p-3 align-items-center">
+          <div class="text-center mb-4"><h3>Notre localisation</h3></div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5208.844075581394!2d2.273711776209437!3d13.233099387106869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11d0177d49ce8e73%3A0x3b1d2f4ccdf3eeb!2sCit%C3%A9%20de%20L&#39;innovation%20de%20Sador%C3%A9!5e1!3m2!1sfr!2sne!4v1765661582183!5m2!1sfr!2sne" 
+          class="w-100 rounded" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+
+    </main>
+
+
+
+        <!-- -------------Footer------------ -->
+
+
+    <footer class="footer shadow p-5 bg-dark text-white ">
+
+        <section class="container-fluid px-4 mt-2 SectFooter1">
+            <div class="row g-4">
+
+                <!-- Bloc gauche -->
+              <div class="col-12 col-md-6">
+                    <div class="row g-4">
+
+                        <!-- Bloc Agritech App -->
+                      <div class="col-12 col-md-12 col-lg-6">
+                            <div>
+                                <h4 class="text-warning">Oumra Prestige</h4>
+                                <p>Votre partenaire de confiance pour un voyage spirituel inoubliable vers La Mecque.</p>
+                            </div>
+                        </div>
+
+                        <!-- Bloc Liens Utiles -->
+                        <div class="col-12 col-md-12 col-lg-6">
+                            <div>
+                                <h4>Liens Rapides</h4>
+                                <ul class="nav d-flex flex-column">
+                                    <li><a class="nav-link text-white hover_orange" href="#">Accueil</a></li>
+                                    <li><a class="nav-link text-white hover_orange" href="#">À propos</a></li>
+                                    <li><a class="nav-link text-white hover_orange" href="#">Réservation</a></li>
+                                    <li><a class="nav-link text-white hover_orange" href="#">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Bloc droit -->
+                <div class="col-12 col-md-6">
+                    <div class="row g-4">
+
+                        <!-- Bloc Nos Services -->
+                        <div class="col-12 col-md-12 col-lg-6">
+                            <div>
+                                <h4>Contact</h4>
+                                <ul class="nav d-flex flex-column">
+                                    <li><a class="nav-link text-white hover_orange" href="#"><i class="bi bi-telephone-inbound-fill"></i> +227 23 45 67 89</a></li>
+                                    <li><a class="nav-link text-white hover_orange" href="#"><i class="bi bi-envelope-fill"></i> contact@oumraprestige.ne</a></li>
+                                    <li><a class="nav-link text-white hover_orange" href="#"><i class="bi bi-geo-alt-fill"></i> Niamey, Niger</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Bloc Contactez Nous -->
+                        <div class="col-12 col-md-12 col-lg-6">
+                            <div>
+                                <h4>Suivez-nous</h4>
+                                <article class="fs-4 d-flex gap-3">
+                                    <i class="hover_orange bi bi-twitter-x"></i>
+                                    <i class="hover_orange bi bi-facebook"></i>
+                                    <i class="hover_orange bi bi-linkedin"></i>
+                                    <i class="hover_orange bi bi-instagram"></i>
+                                </article>
+
+                            </div>
+                        </div>
+
+                    </div>
+              </div>
+
+            </div>
+        </section>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

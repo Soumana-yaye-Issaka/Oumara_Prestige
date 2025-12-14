@@ -1,0 +1,81 @@
+.Logo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.Image_Plan{
+    background: url(Images/PHOTO-2025-12-13-00-24-27.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+}
+.card_icone{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.tree_card{
+    box-shadow: 0px 1px 6px 0px rgba(0,0,0,0.69);
+}
+.tree_card:hover{
+    transition: 1s;
+    transform: scale(1.010);
+    box-shadow: 0px 1px 0px 3px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+.hover_orange:hover{
+    color: orange !important;
+    
+}
+.Six_card{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+.violet{
+    background-color: #933AE5;
+}
+.violet2{
+    background-color: #6e4197;
+}
+.Cercle{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+.form{
+    box-shadow: 0px 1px 4px 2px rgba(0,0,0,0.74);
+}
+.Page_actuel{
+    color: orange !important;
+}
+/* -----------------------Connexion_css---------------- */
+
+.soouligne{
+    height: 1px;
+    width: 50%;
+    background-color: gray;
+}
+.Connexion{
+    width: 40%;
+}
+
+
+@media (max-width:768px) {
+    .nave_photo{
+        color: white !important;
+        background: url(Images/PHOTO-2025-12-13-00-24-27.jpg) !important;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        object-fit: cover;
+    }
+    .blanche_nave{
+        color: white !important;
+    }
+    .Connexion{
+    width: auto;
+}
+}
